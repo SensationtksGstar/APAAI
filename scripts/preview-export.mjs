@@ -4,6 +4,7 @@ import { readFile, stat } from "node:fs/promises";
 
 const root = path.resolve("out");
 const port = Number(process.env.PORT ?? 4173);
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/APAAI";
 const types = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript",
@@ -22,14 +23,15 @@ const types = {
 http
   .createServer(async (request, response) => {
     try {
-      const pathname = decodeURIComponent(
+      let pathname = decodeURIComponent(
         new URL(request.url, "http://localhost").pathname,
       );
       if (pathname === "/") {
-        response.writeHead(302, { Location: "/APAAI/pt/" });
+        response.writeHead(302, { Location: basePath + "/pt/" });
         response.end();
         return;
       }
+      if (!basePath) pathname = "/APAAI" + pathname;
       if (pathname !== "/APAAI" && !pathname.startsWith("/APAAI/"))
         throw new Error("Not found");
       let filename = path.resolve(root, `.${pathname.slice(6) || "/"}`);
@@ -52,3 +54,4 @@ http
   .listen(port, "127.0.0.1", () =>
     console.log(`Preview: http://127.0.0.1:${port}/APAAI/pt/`),
   );
+

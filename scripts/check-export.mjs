@@ -3,6 +3,7 @@ import path from "node:path";
 import { readdir, readFile, stat } from "node:fs/promises";
 
 const root = path.resolve("out");
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/APAAI";
 async function htmlFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   const files = [];
@@ -24,7 +25,8 @@ for (const file of pages) {
     `Developer credit still present in ${file}`,
   );
   const route =
-    "/APAAI/" +
+    basePath +
+    "/" +
     path
       .relative(root, file)
       .split(path.sep)
@@ -34,6 +36,7 @@ for (const file of pages) {
     const href = match[1].replace(/&amp;/g, "&");
     if (/^(?:mailto:|tel:|data:|https?:)/.test(href)) continue;
     const url = new URL(href, "http://localhost" + route);
+    if (!basePath) url.pathname = "/APAAI" + url.pathname;
     assert(
       url.pathname === "/APAAI" || url.pathname.startsWith("/APAAI/"),
       `Wrong base path: ${href} in ${route}`,
@@ -56,6 +59,7 @@ for (const file of pages) {
       const [href, descriptor] = candidate.trim().split(/\s+/);
       assert(/^\d+w$/.test(descriptor), `Invalid image width in ${route}`);
       const url = new URL(href.replace(/&amp;/g, "&"), "http://localhost" + route);
+      if (!basePath) url.pathname = "/APAAI" + url.pathname;
       assert(url.pathname.startsWith("/APAAI/"), `Wrong image base path: ${href}`);
       assert(url.pathname.endsWith(".webp"), `Unoptimized image candidate: ${href}`);
       assert(url.searchParams.has("v"), `Missing image cache version: ${href}`);
@@ -106,3 +110,4 @@ for (const locale of ["pt", "en"])
 console.log(
   `PASS: ${pages.length} HTML pages, ${checked} internal references, ${photos.length} unique project photos and both languages.`,
 );
+

@@ -2,7 +2,7 @@
 
 Website institucional bilingue (PT/EN) para a APAAI - Associacao Portuguesa de Aikido Adaptado Inclusivo.
 
-Site publico: https://sensationtksgstar.github.io/APAAI/pt/
+Site publico: https://apaai.pt/
 
 ## Stack
 
@@ -79,3 +79,4 @@ Nao ha analytics, formularios externos, cookies de marketing nem incorporacoes d
 - Logotipo da Junta de Freguesia da Baixa da Banheira. O nome ja consta na rede de parceiros. O simbolo da Rarissimas foi identificado pelo responsavel e incluido.
 
 `references/` e apenas uma pasta de trabalho e nao e publicada no site. A composicao TMA4ALL recebida inclui a marca de cofinanciamento europeu; nao e usada publicamente porque o documento do cliente indica uma candidatura ainda em desenvolvimento/a aguardar decisao.
+

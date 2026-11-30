@@ -37,7 +37,7 @@ jobs:
       - name: Build static export
         env:
           GITHUB_PAGES: "true"
-          NEXT_PUBLIC_SITE_URL: "https://sensationtksgstar.github.io"
+          NEXT_PUBLIC_SITE_URL: "https://apaai.pt"
         run: npm run build
 
       - name: Validate exported pages and links
@@ -67,3 +67,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+

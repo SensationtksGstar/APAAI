@@ -3,7 +3,11 @@ import { fileURLToPath } from "node:url";
 const isProduction = process.env.NODE_ENV === "production";
 const isGitHubPages = process.env.GITHUB_PAGES === "true";
 const repoName = "APAAI";
-const basePath = isGitHubPages ? `/${repoName}` : "";
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://sensationtksgstar.github.io";
+const isGitHubProjectSite =
+  isGitHubPages && new URL(siteUrl).hostname === "sensationtksgstar.github.io";
+const basePath = isGitHubProjectSite ? `/${repoName}` : "";
 
 const securityHeaders = [
   {
@@ -47,7 +51,7 @@ const nextConfig = {
   output: isGitHubPages ? "export" : undefined,
   trailingSlash: isGitHubPages,
   basePath,
-  assetPrefix: isGitHubPages ? `${basePath}/` : undefined,
+  assetPrefix: basePath ? `${basePath}/` : undefined,
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
   },
@@ -73,3 +77,4 @@ const nextConfig = {
 };
 
 export default nextConfig;
+

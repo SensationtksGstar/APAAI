@@ -72,11 +72,20 @@ export function PartnersSection({ content }: { content: SiteContent }) {
                 ? "Cooperação internacional, partilha de experiências e desenvolvimento conjunto de projetos europeus na área das artes marciais adaptadas e inclusivas."
                 : "International cooperation, shared experience and joint development of European projects in adapted and inclusive martial arts."}
             </p>
-            <p className="mt-3 text-sm leading-6 text-white/65">
-              {pt
-                ? "Candidatura Erasmus+ em desenvolvimento / a aguardar decisão."
-                : "Erasmus+ application in development / awaiting a decision."}
-            </p>
+            <div className="mt-4 flex items-center gap-3 text-sm leading-6 text-white/75">
+              <Image
+                src={getAssetPath("/media/eu-emblem.svg")}
+                alt={pt ? "Emblema da União Europeia" : "European Union emblem"}
+                width={48}
+                height={32}
+                className="h-8 w-12 shrink-0 rounded-[2px]"
+              />
+              <p>
+                {pt
+                  ? "A APAAI participa num projeto Erasmus+ cofinanciado pela União Europeia."
+                  : "APAAI participates in an Erasmus+ project co-funded by the European Union."}
+              </p>
+            </div>
           </div>
         </div>
         <h3 className="mt-10 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">

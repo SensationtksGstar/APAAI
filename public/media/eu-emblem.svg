@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">European Union emblem</title>
+  <rect width="900" height="600" fill="#003399"/>
+  <g fill="#FFCC00">
+    <path id="star" d="M0-33.333 7.607-10.48 31.685-10.301 12.33 4 19.596 26.98 0 12.944-19.596 26.98-12.33 4-31.685-10.301-7.607-10.48Z"/>
+    <use href="#star" transform="translate(450 100)"/>
+    <use href="#star" transform="translate(550 126.795)"/>
+    <use href="#star" transform="translate(623.205 200)"/>
+    <use href="#star" transform="translate(650 300)"/>
+    <use href="#star" transform="translate(623.205 400)"/>
+    <use href="#star" transform="translate(550 473.205)"/>
+    <use href="#star" transform="translate(450 500)"/>
+    <use href="#star" transform="translate(350 473.205)"/>
+    <use href="#star" transform="translate(276.795 400)"/>
+    <use href="#star" transform="translate(250 300)"/>
+    <use href="#star" transform="translate(276.795 200)"/>
+    <use href="#star" transform="translate(350 126.795)"/>
+  </g>
+</svg>

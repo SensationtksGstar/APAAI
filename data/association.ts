@@ -104,12 +104,12 @@ export const teamGroups: Array<{
     },
     members: [
       {
-        name: "Prof. Doutor Amílcar Antunes",
+        name: "Professor Doutor Amílcar Antunes",
         role: {
           pt: "Coordenação Pedagógica e Técnico-Científica",
           en: "Pedagogical and Technical-Scientific Coordination",
         },
-        grade: "6.º Dan ACPA | 6.º Dan Aikikai",
+        grade: "6.º Dan Aikikai",
       },
     ],
   },

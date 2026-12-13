@@ -78,5 +78,4 @@ Nao ha analytics, formularios externos, cookies de marketing nem incorporacoes d
 - Noticias e eventos com datas e textos aprovados. Enquanto nao forem fornecidos, a secao remete para as novidades oficiais no Facebook, sem eventos inventados.
 - Logotipo da Junta de Freguesia da Baixa da Banheira. O nome ja consta na rede de parceiros. O simbolo da Rarissimas foi identificado pelo responsavel e incluido.
 
-`references/` e apenas uma pasta de trabalho e nao e publicada no site. A composicao TMA4ALL recebida inclui a marca de cofinanciamento europeu; nao e usada publicamente porque o documento do cliente indica uma candidatura ainda em desenvolvimento/a aguardar decisao.
-
+`references/` e apenas uma pasta de trabalho e nao e publicada no site. A secao de Parcerias identifica a participacao da APAAI num projeto Erasmus+ cofinanciado pela Uniao Europeia e apresenta o emblema europeu.
